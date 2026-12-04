@@ -15,6 +15,7 @@ Vocab list for French to English practice. Data lives in `french_vocab.csv`.
 | last_practiced | Date of last practice (YYYY-MM-DD). |
 | times_practiced | Number of practice sessions including the word. |
 | recent_accuracy | Last 5 results, newest last, 1 = correct, 0 = wrong (e.g. 1,0,1,1,1). |
+| notes | Traps, other important meanings, and common idioms for the word. |
 
 ## Rules
 

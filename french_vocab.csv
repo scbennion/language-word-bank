@@ -1,12 +1,12 @@
-word,part_of_speech,gender,spoken_use,group,confidence,last_practiced,times_practiced,recent_accuracy
-tandis que,conjunction,,rare/written only,connectors,0.05,2026-11-30,1,
-cou,noun,m,common,body parts,0.05,2026-11-30,1,
-poignet,noun,m,common,body parts,0.05,2026-11-30,1,
-jambe,noun,f,common,body parts,0.05,2026-11-30,1,
-cheville,noun,f,common,body parts,0.05,2026-11-30,1,
-poitrine,noun,f,common,body parts,0.05,2026-11-30,1,
-éclair,noun,m,common,weather,0.05,2026-12-04,1,
-crainte,noun,f,occasional,emotions,0.05,2026-12-04,1,
-parmi,preposition,,common,prepositions,0.05,2026-12-04,1,
-pas plus que,adverbial phrase,,common,comparisons,0.05,2026-12-04,1,
-se rendre,verb,,occasional,movement,0.05,2026-12-04,1,
+word,part_of_speech,gender,spoken_use,group,confidence,last_practiced,times_practiced,recent_accuracy,notes
+tandis que,conjunction,,rare/written only,connectors,0.05,2026-11-30,1,,Never means 'although' (use bien que or alors que). In speech use alors que (contrast) or pendant que (same time).
+cou,noun,m,common,body parts,0.05,2026-11-30,1,,Back of the neck is la nuque.
+poignet,noun,m,common,body parts,0.05,2026-11-30,1,,Common pairing: se fouler le poignet (to sprain your wrist).
+jambe,noun,f,common,body parts,0.05,2026-11-30,1,,"Feminine: la jambe, not le jambe. Idiom: tenir la jambe à quelqu'un = to hold someone up with long, boring talk."
+cheville,noun,f,common,body parts,0.05,2026-11-30,1,,Idiom: avoir les chevilles qui enflent = to get a big head. Also a dowel or peg; être en cheville avec quelqu'un = to be in cahoots.
+poitrine,noun,f,common,body parts,0.05,2026-11-30,1,,"Chest (J'ai mal à la poitrine); about a woman can mean bust. Cooking: poitrine de porc = pork belly, poitrine fumée = smoked bacon. Chicken breast is blanc de poulet."
+éclair,noun,m,common,weather,0.05,2026-12-04,1,,Flash of lightning (foudre = the strike). Also the pastry; fermeture éclair = zipper; en un éclair = in a flash; visite éclair = lightning visit.
+crainte,noun,f,occasional,emotions,0.05,2026-12-04,1,,"More formal than peur. De crainte que + subjunctive (often with ne); de crainte de + infinitive. Set phrases: sans crainte, n'ayez crainte."
+parmi,preposition,,common,prepositions,0.05,2026-12-04,1,,"Needs a plural or a group (parmi les gens, parmi nous). For two specific things use entre."
+pas plus que,adverbial phrase,,common,comparisons,0.05,2026-12-04,1,,"Comparison: no more than, not any more than. With a quantity use pas plus de. After a negation plus is pronounced [ply]."
+se rendre,verb,,occasional,movement,0.05,2026-12-04,1,,Pronominal. To go (formal; speech uses aller); to surrender (se rendre à la police); se rendre compte = to realize (very common). Passé simple (je m'y rendis) is written only; speech uses je m'y suis rendu(e).
