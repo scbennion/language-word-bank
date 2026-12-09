@@ -1,6 +1,6 @@
 word,part_of_speech,gender,spoken_use,group,confidence,last_practiced,times_practiced,recent_accuracy,notes
 tandis que,conjunction,,rare/written only,connectors,0.05,2026-11-30,1,,Never means 'although' (use bien que or alors que). In speech use alors que (contrast) or pendant que (same time).
-cou,noun,m,common,body parts,0.05,2026-11-30,1,,Back of the neck is la nuque.
+cou,noun,m,common,body parts,0.05,2026-11-30,1,,"Back of the neck is la nuque. Homophones, all pronounced [ku]: coup (blow), coût (cost), coud (sews, from coudre)."
 poignet,noun,m,common,body parts,0.05,2026-11-30,1,,Common pairing: se fouler le poignet (to sprain your wrist).
 jambe,noun,f,common,body parts,0.05,2026-11-30,1,,"Feminine: la jambe, not le jambe. Idiom: tenir la jambe à quelqu'un = to hold someone up with long, boring talk."
 cheville,noun,f,common,body parts,0.05,2026-11-30,1,,Idiom: avoir les chevilles qui enflent = to get a big head. Also a dowel or peg; être en cheville avec quelqu'un = to be in cahoots.
@@ -22,3 +22,6 @@ valider,verb,,common,computing,0.05,2026-12-06,1,,"To validate, confirm, approve
 guérison,noun,f,occasional,health,0.05,2026-12-06,1,,"Healing or recovery (of a patient or a wound); en voie de guérison = on the road to recovery. Also being cured. A remedy is un remède, not une guérison. Get-well wish: un prompt rétablissement. Verb: guérir."
 acharné,adjective,,occasional,intensity,0.05,2026-12-07,1,,"Agrees: acharnée, acharnés. Relentless, fierce, dogged: travail acharné, lutte acharnée, fumeur acharné. Noun: un acharné de + noun = a fanatic or addict (un acharné du travail = workaholic). Verb: s'acharner sur quelqu'un = to set upon someone."
 aux aguets,adverbial phrase,m,occasional,alertness,0.05,2026-12-07,1,,"Aguets is masculine plural and only exists in this phrase. Être aux aguets = to be on the lookout, on the alert. Invariable. Close synonyms: à l'affût, sur le qui-vive."
+songe,noun,m,rare/written only,dreams,0.05,2026-12-09,1,,"Literary word for a dream; everyday word is rêve. En songe = in a dream (voir quelqu'un en songe). Verb songer à = to think of, consider (formal): Je songe à m'installer en Provence."
+dresser,verb,,occasional,position,0.05,2026-12-09,1,,"Dressa = passé simple, 3rd person singular (written only; speech uses a dressé). To erect or put up (une tente); to draw up (une liste, un bilan, un procès-verbal); to train an animal (dresser un chien); dresser l'oreille = to prick up one's ears. Se dresser = to rise up, stand tall, rise against (se dresser contre l'injustice). False friend: not 'to dress' (that is habiller or s'habiller)."
+embouchure,noun,f,occasional,geography,0.05,2026-12-09,1,,"Main meaning: mouth of a river (à l'embouchure de la Seine); the two forms are un estuaire and un delta. Opposite: la source. Music: mouthpiece of a wind instrument, also the player's lip technique. Horse: bit. English 'embouchure' only keeps the music sense. Related verb: emboucher."
